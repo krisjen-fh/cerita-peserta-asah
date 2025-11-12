@@ -1,0 +1,26 @@
+{
+  "id": "/#/",
+  "start_url": "/#/",
+  "scope": "/",
+  "name": "Cerita Peserta Asah",
+  "short_name": "Cerita Asah",
+  "description": "Dicoding Story adalah sebuah web tempat anak-anak peserta Asah Led by Dicoding dapat menyampaikan aspirasi dan bereksperimen dengan berbagai ide.",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+  {
+    "src": "screenshot.png",
+    "sizes": "1854x907",
+    "type": "image/png"
+  }
+  ]
+}
