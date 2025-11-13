@@ -36,7 +36,7 @@ export async function getLogin({ email, password }) {
   });
 }
 
-export async function geRegistered({ name, email, password }) {
+export async function getRegistered({ name, email, password }) {
   return requestJson(ENDPOINTS.REGISTER, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
